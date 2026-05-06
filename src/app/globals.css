@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --jaleo-bg: #f4ecdb;
+  --jaleo-ink: #211611;
+  --jaleo-brand: #7a4a23;
+  --jaleo-brand-dark: #3f2410;
+}
+
+html,
+body {
+  background: var(--jaleo-bg);
+  color: var(--jaleo-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-xl bg-jaleo px-4 py-3 text-sm font-semibold text-white shadow-sm transition active:scale-[0.98] hover:bg-jaleo-dark disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center justify-center rounded-xl border border-jaleo/30 bg-white px-4 py-3 text-sm font-semibold text-jaleo-ink transition active:scale-[0.98] hover:bg-jaleo-cream;
+  }
+  .input {
+    @apply w-full rounded-lg border border-jaleo/20 bg-white px-3 py-2 text-base shadow-sm focus:border-jaleo focus:outline-none focus:ring-2 focus:ring-jaleo/30;
+  }
+  .label {
+    @apply block text-xs font-medium uppercase tracking-wide text-jaleo-ink/70;
+  }
+  .card {
+    @apply rounded-2xl bg-white shadow-sm ring-1 ring-jaleo/10;
+  }
+}
